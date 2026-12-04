@@ -1,6 +1,6 @@
 {
   "name": "seleniumbase",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "title": "مكتبة seleniumbase للغة APL",
   "description": "أتمتة واختبار الويب. كلمات عربية للغة APL تلف حزمة seleniumbase.",
   "entry": "seleniumbase_funcs.py",
