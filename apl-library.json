@@ -1,18 +1,19 @@
 {
-  "name": "seleniumbase",
-  "version": "1.1.0",
-  "title": "مكتبة seleniumbase للغة APL",
-  "description": "أتمتة واختبار الويب. كلمات عربية للغة APL تلف حزمة seleniumbase.",
-  "entry": "seleniumbase_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "seleniumbase"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "seleniumbase"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-seleniumbase"
+ "name": "seleniumbase",
+ "version": "1.1.0",
+ "title": "مكتبة seleniumbase للغة APL",
+ "description": "أتمتة واختبار الويب. كلمات عربية للغة APL تلف حزمة seleniumbase.",
+ "entry": "seleniumbase_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "seleniumbase"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "seleniumbase"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-seleniumbase",
+ "package": "seleniumbase"
 }
